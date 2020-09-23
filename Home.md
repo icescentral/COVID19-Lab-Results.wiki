@@ -93,7 +93,7 @@ These criteria were developed by OHDS, in consultation with ICES and MOH, after 
 ### v) Validation
 To quantify the degree of OLIS under-reporting, ICES determined the overlap between OLIS and other sources of COVID-19 laboratory test data. 
 
-**Methodology:** 
+**Methodology:** <br/ >
 Other sources of COVID-19 laboratory test data were integrated to create a comprehensive (‘gold standard’) dataset, including: 
 1. Distributed Testing Labs (DL): Testing data from labs within the COVID-19 Diagnostic Network (only up to April 13, 2020)
 2. Public Health Ontario (PHO) Labware: All COVID-19 tests performed by a PHO laboratory (only up to May 21, 2020)
