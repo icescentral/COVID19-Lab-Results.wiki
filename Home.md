@@ -5,7 +5,7 @@ This Wiki describes the methods used at ICES to identify Coronavirus Disease 201
 
 # Methods
 ## i)	Background Information
-COVID-19 is a new highly infectious disease that is caused by the SARS-CoV-2 virus. It was first reported in China in December 2019, and the first known case in Ontario was on January 25, 2020. Coronaviruses are transmitted through respiratory droplets, causing respiratory infections. Symptoms can range from mild fever and cough, to more severe breathing difficulties, pneumonia, and death. COVID-19 infection is confirmed through laboratory tests by taking an upper or lower respiratory tract specimen (e.g. nasopharyngeal swab) and performing a real-time polymerase chain reaction (PCR) test. For more information on COVID-19, refer to the [Public Health Agency of Canada website – Coronavirus disease (COVID-19)](https://www.canada.ca/en/public-health/services/diseases/coronavirus-disease-covid-19.html). All Ontario labs reporting COVID-19 tests must adhere to reporting guidelines set out by the OHDS, including ensuring that all results are reported to OLIS[1]. 
+COVID-19 is a new highly infectious disease that is caused by the SARS-CoV-2 virus. It was first reported in China in December 2019, and the first known case in Ontario was on January 25, 2020. Coronaviruses are transmitted through respiratory droplets, causing respiratory infections. Symptoms can range from mild fever and cough, to more severe breathing difficulties, pneumonia, and death. COVID-19 infection is confirmed through laboratory tests by taking an upper or lower respiratory tract specimen (e.g. nasopharyngeal swab) and performing a real-time polymerase chain reaction (PCR) test. For more information on COVID-19, refer to the [Public Health Agency of Canada website – Coronavirus disease (COVID-19)](https://www.canada.ca/en/public-health/services/diseases/coronavirus-disease-covid-19.html). All Ontario labs reporting COVID-19 tests must adhere to reporting guidelines set out by the OHDS, including ensuring that all results are reported to OLIS[[1](https://github.com/icescentral/COVID19-Lab-Results/wiki#references-)]. 
 
 Since March 2020, the ICES OLIS COVID-19 Data Working Group (DWG), in collaboration with teams from the Health Analytics and Insights and Health Data Science branches from Ontario’s Ministry of Health (MOH), have worked swiftly to understand, interpret, and validate the OLIS COVID-19 data so they can be used for reporting and research purposes to address immediate public health and health systems questions. 
 
@@ -22,18 +22,18 @@ The original minimum dataset received from OHDS contains identifiers to allow fo
 The output of this script assigns test results for COVID-19 and other respiratory viruses at the observation-level, which are appended to the original minimum dataset (covid19_olis_mds.sas7bdat). The original free-text test results and other identifying variables are removed before posting this dataset.
 
 The following variables are appended to the original minimum dataset:
-* covid – SARS-CoV-2
-* adenovirus - Adenovirus
-* bocavirus – Bocavirus
-* coronavirus – Seasonal coronavirus, which is distinct from COVID-19
-* flu – Influenza
-* flu_a – Influenza A
-* flu_a_h1 – Influenza A/H1N1
-* flu_a_h3 - Influenza A/H3N2
-* flu_b – Influenza B
-* entero_rhino – Enterovirus / Rhinovirus
-* hmv – Human metapneumovirus
-* para – Parainfluenza
+> * covid – SARS-CoV-2
+> * adenovirus - Adenovirus
+> * bocavirus – Bocavirus
+> * coronavirus – Seasonal coronavirus, which is distinct from COVID-19
+> * flu – Influenza
+> * flu_a – Influenza A
+> * flu_a_h1 – Influenza A/H1N1
+> * flu_a_h3 - Influenza A/H3N2
+> * flu_b – Influenza B
+> * entero_rhino – Enterovirus / Rhinovirus
+> * hmv – Human metapneumovirus
+> * para – Parainfluenza
 
 For each virus, a value is assigned, as Positive [P], Presumptive-positive [S], Indeterminate [I], Negative [N], Pending [D], Cancelled [C], Rejected [R]. If the value is null, it is assumed that the individual was not tested for that specific virus on that date.
 
