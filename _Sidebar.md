@@ -2,7 +2,7 @@
 
 [Background information](https://github.com/icescentral/COVID19-Lab-Results/wiki#ibackground-information)
 
-[Data sources](https://github.com/icescentral/COVID19-Lab-Results/wiki#idata-sources)
+[Data sources](https://github.com/icescentral/COVID19-Lab-Results/wiki#iidata-sources)
 
 Description of the steps
 
