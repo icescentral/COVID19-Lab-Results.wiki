@@ -1,21 +1,21 @@
 This Wiki describes how the Ontario Laboratory Information System (OLIS) COVID-19 laboratory results data are received, processed, used and interpreted at ICES, an Ontario-based not-for-profit health institute.
 
-## Date last updated 
-10-Sep-2020
+# Date last updated 
+23-Sep-2020
 
-## Introduction
+# Introduction
 This Wiki describes the methods used at ICES to identify Coronavirus Disease 2019 (COVID-19) infection in the Ontario Laboratory Information System (OLIS) – the provincial repository of laboratory tests and results – provided to ICES by eHealth Ontario (now part of Ontario Health Digital Services, OHDS). 
 
-## Methods
-### i)	Background Information
+# Methods
+## i)	Background Information
 COVID-19 is a new highly infectious disease that is caused by the SARS-CoV-2 virus. It was first reported in China in December 2019, and the first known case in Ontario was on January 25, 2020. Coronaviruses are transmitted through respiratory droplets, causing respiratory infections. Symptoms can range from mild fever and cough, to more severe breathing difficulties, pneumonia, and death. COVID-19 infection is confirmed through laboratory tests by taking an upper or lower respiratory tract specimen (e.g. nasopharyngeal swab) and performing a real-time polymerase chain reaction (PCR) test. For more information on COVID-19, refer to the [Public Health Agency of Canada website – Coronavirus disease (COVID-19)](https://www.canada.ca/en/public-health/services/diseases/coronavirus-disease-covid-19.html). All Ontario labs reporting COVID-19 tests must adhere to reporting guidelines set out by the OHDS, including ensuring that all results are reported to OLIS<1>. 
 
 Since March 2020, the ICES OLIS COVID-19 Data Working Group (DWG), in collaboration with teams from the Health Analytics and Insights and Health Data Science branches from Ontario’s Ministry of Health (MOH), have worked swiftly to understand, interpret, and validate the OLIS COVID-19 data so they can be used for reporting and research purposes to address immediate public health and health systems questions. 
 
-### ii)	Data sources 
+## ii)	Data sources 
 On April 7th, 2020, ICES started to receive daily feeds of COVID-19 test orders recorded in OLIS, from OHDS. The data received are a minimum dataset extracted from lab orders with COVID-19-specific test request (TR) codes or Logical Observation Identifiers Names and Codes (LOINC) and other TR/LOINC codes indicative of viral or respiratory virus testing. See section **iv) Codes, scale or range of values** for the full list of the TR/LOINC codes used. 
 
-### iii) Description of the steps
+## iii) Description of the steps
 The goal was to create an efficient method to accurately interpret large amounts of incoming COVID-19 data so that it can be used for research purposes as rapidly as possible. A set of [scripts](https://github.com/icescentral/COVID19-Lab-Results) were created at ICES to process the OHDS original minimum dataset into two research-ready datasets by: 1) parsing lab results pertaining to SARS-CoV-2 and other respiratory viruses, and 2) rolling-up the COVID-19 lab results into more clinically relevant “testing episodes”. We used Jupyter Notebook (including Python libraries: pandas, numpy, nltk, re) and designed the algorithms based on laboratory data from OLIS, but respiratory virus test results are likely to be reported in a similar fashion elsewhere. 
 
 
@@ -69,7 +69,7 @@ The recommended analytical dataset (covid19_olis_epi.sas7bdat) is derived by agg
 
 The [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script rolls-up interpretations from test results into "testing episodes", which we define as each unique combination of patientid and observationdate (i.e., specimen collection date). We created different hierarchies so that the most relevant COVID-related test results would take priority in the roll-up. Please refer to the [Overview](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) section of the script for a more detailed description. 
 
-### iv) Codes, scale or range of values
+## iv) Codes, scale or range of values
 The following is a list of COVID-19-specific TR or LOINC codes, and other TR/LOINC codes indicative of respiratory virus testing (Table 2). These codes, alongside keywords such as “COVID”, “SARS-CoV-2”, “Novel coronavirus” or “nCOV” or microorganism SNOMED codes (840533007 [SARS-CoV-2], 168209000 [No Virus Identified]), were used to define the data pull criteria from OLIS.
 
 **Table 2. Test Request (TR) and Logical Observation Identifiers Names and Codes (LOINC) indicative of respiratory virus testing.**  
@@ -90,7 +90,7 @@ The following is a list of COVID-19-specific TR or LOINC codes, and other TR/LOI
 
 These criteria were developed by OHDS, in consultation with ICES and the Ontario MOH, after review of early data feeds. Standardized reporting of COVID-19 results is encouraged but variability between laboratories is observed. The ICES DWG monitors and communicates changes as they are identified.
 
-### v) Validation
+## v) Validation
 To quantify the degree of OLIS under-reporting, ICES determined the overlap between OLIS and other sources of COVID-19 laboratory test data. 
 
 **Methodology:** 
@@ -113,44 +113,47 @@ Challenges included no common identifier for test/specimen across all 4 datasets
 
 The number of individuals who tested positive in OLIS is around 90% of the cases reported by the [Ontario MOH website](https://covid-19.ontario.ca/) (i.e. iPHIS). Under-reporting may be due to a number of factors, including that early tests were performed at the National Microbiology Laboratory (in addition PHO); some hospital labs did not contribute all or part of their data to OLIS (e.g., Hospital for Sick Children performed tests in March but was not a reporting lab in OLIS until April 20, therefore OLIS likely underestimates the number of children tested); changes in the responsibility for reporting of lab results into OLIS (e.g., miscommunication between ordering facility and performing laboratory as to who reports the final result to OLIS); unconsented records (~500 individuals); lab requisitions entered into OLIS without a health card number (HCN), or a medical record number (MRN) that would permit linkage. OHDS links HCNs to test results submitted to OLIS with an MRN if possible, however, as of July 31 2020, OLIS records for ~4,000 individuals are not in the ICES data feed due to unresolved HCNs.
 
-### vi) Additional information
+## vi) Additional information
 
-**Considerations for Analysis**
+# Considerations for Analysis
 
-**_Start date_** <br />
+**Start date** <br />
 The DWG recommends using the following criteria to analyze COVID-19 episodes with a valid result: 
 * ObservationDate ≥ January 15, 2020 
 * covidtest = ‘T’ 
 * valikn = ‘V’ 
 NOTE: In the ICES OLIS data, the first positive COVID-19 case was detected in mid-February 2020. It is suspected that earlier positive cases were not reported in OLIS; or if reported, came as a faxed document which ICES currently does not have access to. Tests dated prior to January 2020 are likely data entry errors in the ObservationDate field. ICES did not modify any dates from the original OLIS feed.
 
-**_Reported date_** <br />
+**Reported date** <br />
 The reported date (ObservationReleaseDate) is when the COVID-19 result was completed and released. Nearly all results reported up to the day before receiving the dataset are in each daily dataset. There is variability in the time between specimen collection and reported date. The date used as an index date depends on the research question. For e.g., the specimen collection date (ObservationDate) = closest time to infection; the reported date = date when result was “finalized” and reported to public health units for case management follow-up.
 
-**_Unit of analysis_** <br />
+**Unit of analysis** <br />
 Each row in the recommended analytic dataset is a testing episode. If counting the number of testing episodes per day then the interpretation = “Number of unique individuals tested per day”, not “Number of tests completed”. Individuals could have > 1 testing episode (multiple rows) over time (e.g. Day 1 = Negative, Day 10 = re-tested and positive). Depending on the research objective, you may need to select 1 testing episode per individual as your index.
 * E.g.: To compare individuals ever tested positive vs. negative, choose 1st positive testing episode
 * E.g.: To study health care use after COVID-19 testing, choose earliest testing episode
 
-**_Postal code_** <br />
+**Postal code** <br />
 The pstlcode recorded in OLIS on a testing episode date might not be the same as the pstlcode in the most recent Ontario MOH Registered Persons Database (RPDB). The address information in OLIS is the patient’s address (“whatever was recorded by the lab”). Based on our current knowledge, it is unclear whether the address can represent other locations (e.g., setting of test, workplace). 
 
-**_Concurrent testing for other respiratory viruses_** <br />
+**Concurrent testing for other respiratory viruses** <br />
 In some hospitals or in some types of patients (e.g., inpatients), other respiratory viruses along with COVID-19 are tested for simultaneously as part of the same lab order or test request. Where possible, the Python script assigned values for each respiratory virus. These variables are only available in the Level 1 minimum dataset. If it is important to know what other respiratory viruses were tested for on the same testing episode date, the ordersid(s) of the testing episode can be linked back to the Level 1 minimum dataset. However, it is possible that test requests for other respiratory virus that were part of the same ordersid or testing episode as a COVID-19 test were not part of the data cut from OHDS. Thus, if there are no results for other respiratory viruses this does not imply they were negative for other viruses.
 
-**_Location of specimen collection_** <br />
+**Location of specimen collection** <br />
 The lab that performed the test and generated the result (PerformingLabOrgName) and the organization that reported the results into OLIS (ReportingLabOrgName) in the minimum dataset may not be an accurate proxy for where the specimen was collected. Other variables available include OrderingFacilityOrgName and SpecimenCollectionOrgName, however a high proportion of observations have these values missing. 
 
-## Limitations/Cautions
+# Limitations/Cautions
 
-**_Reporting delay_** <br />
+**Reporting delay** <br />
 Due to the time required for transportation and processing of specimens, it takes up to 6 days for approximately 95% of results to be finalized and reported for a given testing date. In other words, the larger the difference between when the dataset was received and the specimen collection date (observationdate), the more likely we have all of the results for that specimen collection date.
 
-**_Uncertain how to define unique “tests” in OLIS_** <br />
+**Uncertain how to define unique “tests” in OLIS** <br />
 The [Ontario MOH website](https://covid-19.ontario.ca/) reports “Total tests completed”, which represents the total tests completed by the COVID-19 Clinical Lab network and not persons tested (based on number reported by the laboratories in this network). How unique tests are recorded in OLIS depends on the performing and reporting laboratories. For example, a unique “test” may be defined by Testing event, Test request, Lab order, or by the target gene.
 
-**_Under-reporting in OLIS_** <br />
+**Under-reporting in OLIS** <br />
 Please refer to the [v) Validation](https://github.com/icescentral/COVID19-Lab-Results/wiki#v-validation) section for more information.
 
-## References
+# References <br />
 1. Ontario Health Digital Services. OLIS - Guidance to reporting COVID-19 results. Version 3.0, June 10, 2020.  
+
+# Contact <br />
+Please email Branson Chen [branson.chen@ices.on.ca] for any questions about the COVID19_processing script, Kinwah Fung [kinwah.fung@ices.on.ca] and Hannah Chung [hannah.chung@ices.on.ca] for any questions about the COVID19_rollup script, and Mahmoud Azimaee [mahmoud.azimaee@ices.on.ca] for any other inquiries.
