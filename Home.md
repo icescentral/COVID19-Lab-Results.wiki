@@ -69,6 +69,25 @@ The recommended analytical dataset (covid19_olis_epi.sas7bdat) is derived by agg
 
 The [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script rolls-up interpretations from test results into "testing episodes", which we define as each unique combination of patientid and observationdate (i.e., specimen collection date). We created different hierarchies so that the most relevant COVID-related test results would take priority in the roll-up. Please refer to the [Overview](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) section of the script for a more detailed description. 
 
+### iv) Codes, scale or range of values
+The following is a list of COVID-19-specific TR or LOINC codes, and other TR/LOINC codes indicative of respiratory virus testing (Table 2). These codes, alongside keywords such as “COVID”, “SARS-CoV-2”, “Novel coronavirus” or “nCOV” or microorganism SNOMED codes (840533007 [SARS-CoV-2], 168209000 [No Virus Identified]), were used to define the data pull criteria from OLIS.
+
+**Table 2. Test request (TR) and LOINC codes indicative of respiratory virus testing**
+| **TR/LOINC code**	| **Description** |
+| :------------ | :-------- |
+| TR12936-1	| 2019 Novel Coronavirus PCR |
+| TR12937-9	| 2019 Novel coronavirus RNA panel |
+| 41461-5	| VIRUS IDENTIFIED:PRID:PT:XXX:NOM |
+| 94314-2	| 2019 Novel coronavirus RdRp gene:PrThr:Pt:XXX:Ord:Probe.amp.tar |
+| 94315-9	| 2019 Novel coronavirus E gene:PrThr:Pt:XXX:Ord:Probe.amp.tar |
+| 94316-7	| 2019 Novel coronavirus N gene:PrThr:Pt:XXX:Ord:Probe.amp.tar |
+| XON10842-3	| INTERPRETATION:IMP:Pt:XXX:NAR |
+| XON13512-9	| Coronavirus RdRp gene:PrThr:Pt:XXX:Ord:probe.amp.tar |
+| XON13527-7	| XON13527-7 / COVID-19 virus PCR Interpretation:Imp:PT:XXX:Nar |
+| XON13528-5	| SARS coronavirus 1:PrThr:Pt:XXX:Ord:Probe.amp.tar |
+| XON13529-3	| SARS coronavirus 2 ORF1ab:PrThr:Pt:XXX:Ord:Probe.amp.tar |
+| XON13531-9	| SARS coronavirus 2 S gene RNA:PrThr:Pt:XXX:Ord:Probe.amp.tar |
+
 
 
 
