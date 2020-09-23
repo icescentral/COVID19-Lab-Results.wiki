@@ -143,7 +143,7 @@ The lab that performed the test and generated the result (PerformingLabOrgName) 
 
 ## Limitations/Cautions
 
-**_Reporting delay _** <br />
+**_Reporting delay_** <br />
 Due to the time required for transportation and processing of specimens, it takes up to 6 days for approximately 95% of results to be finalized and reported for a given testing date. In other words, the larger the difference between when the dataset was received and the specimen collection date (observationdate), the more likely we have all of the results for that specimen collection date.
 
 **_Uncertain how to define unique “tests” in OLIS_** <br />
@@ -151,3 +151,6 @@ The [Ontario MOH website](https://covid-19.ontario.ca/) reports “Total tests c
 
 **_Under-reporting in OLIS_** <br />
 Please refer to the [v) Validation](https://github.com/icescentral/COVID19-Lab-Results/wiki#v-validation) section for more information.
+
+## References
+1. Ontario Health Digital Services. OLIS - Guidance to reporting COVID-19 results. Version 3.0, June 10, 2020.  
