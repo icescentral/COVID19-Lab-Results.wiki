@@ -69,7 +69,7 @@ The recommended analytical dataset (covid19_olis_epi.sas7bdat) is derived by agg
 | covidresult 	| COVID19 test result assigned at the testing episode-level based on the hierarchy of results among all ordersid on the same date. <br /> (Positive/Presumptive > Indeterminate > Negative > Pending > Cancelled > Rejected) | 
 | final_result_ordersids | All ORDERSIDs within the same testing episode that have the same final COVIDRESULT (assigned after roll-up) | 
 
-The [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script rolls-up interpretations from test results into "testing episodes", which we define as each unique combination of patientid and observationdate (i.e., specimen collection date). We created different hierarchies so that the most relevant COVID-related test results would take priority in the roll-up. 
+The [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script rolls-up interpretations from test results into "testing episodes", which we define as each unique combination of patientid and observationdate (i.e., specimen collection date). We created different hierarchies so that the most relevant COVID-related test results would take priority in the roll-up. Please refer to the [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) description for more details. 
 
 
 
