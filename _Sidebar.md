@@ -6,14 +6,14 @@
 
 [Description of the steps](https://github.com/icescentral/COVID19-Lab-Results/wiki#iii-description-of-the-steps)
 
-Codes, scale or range of values
+[Codes, scale or range of values](https://github.com/icescentral/COVID19-Lab-Results/wiki#iv-codes-scale-or-range-of-values)
 
-Validation
+[Validation]
 
-Additional information
+[Additional information]
 
-Limitations/Cautions
+[Limitations/Cautions]
 
-References
+[References]
 
-Contacts
+[Contacts]
