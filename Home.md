@@ -54,7 +54,7 @@ The recommended analytical dataset (covid19_olis_epi.sas7bdat) is derived by agg
 
 **Table 1. Variables included in the recommended analytical dataset**
 | **Variable** | **Label** |
-| ------------ | :-------- |
+| :------------ | :-------- |
 | prov | Province based on the postal code from OLIS record |
 | pstlcode | Postal code from OLIS record |
 | bdate | Patient Date of Birth from OLIS record |
