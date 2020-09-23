@@ -93,15 +93,15 @@ These criteria were developed by OHDS, in consultation with ICES and MOH, after 
 ### v) Validation
 To quantify the degree of OLIS under-reporting, ICES determined the overlap between OLIS and other sources of COVID-19 laboratory test data. 
 
-**Methodology:** <br /> Other sources of COVID-19 laboratory test data were integrated to create a comprehensive (‘gold standard’) dataset, including: 
+**Methodology:** 
+
+Other sources of COVID-19 laboratory test data were integrated to create a comprehensive (‘gold standard’) dataset, including: 
 1. Distributed Testing Labs (DL): Testing data from labs within the COVID-19 Diagnostic Network (only up to April 13, 2020)
 2. Public Health Ontario (PHO) Labware: All COVID-19 tests performed by a PHO laboratory (only up to May 21, 2020)
 3. Integrated Public Health Information System (iPHIS): Confirmed COVID-19 cases with additional risk factor and outcome information (cumulative dataset received daily) from all Ontario Public Health Units. This is the case data reported by the Ministry of Health. 
 4. OLIS
 
-Challenges included no common identifier for test/specimen across all 4 datasets; dates from each dataset are used differently (e.g., specimen collection date [OLIS] vs. login date [DL, Labware]); iPHIS is an individual-level dataset with only positive cases, while others are at the testing episode level (positive and negative).
-
-To avoid double counting testing episodes, we identified the “same” testing event across datasets by matching on dates (+/- 3 days). Results between datasets for “same” event were concordant >99%. To avoid double counting positive cases, we identified the “closest” test episode for each iPHIS case using specimen date > collection date > case reported date. The relative contributions of each dataset were compared after accounting for overlap. Cases created in iPHIS underwent deterministic and probabilistic linkage with the MOH’s Registered Persons Database (RPDB) containing encrypted health card numbers and demographic information for people ever registered with the Ontario Health Insurance Plan.
+Challenges included no common identifier for test/specimen across all 4 datasets; dates from each dataset are used differently (e.g., specimen collection date [OLIS] vs. login date [DL, Labware]); iPHIS is an individual-level dataset with only positive cases, while others are at the testing episode level (positive and negative). To avoid double counting testing episodes, we identified the “same” testing event across datasets by matching on dates (+/- 3 days). Results between datasets for “same” event were concordant >99%. To avoid double counting positive cases, we identified the “closest” test episode for each iPHIS case using specimen date > collection date > case reported date. The relative contributions of each dataset were compared after accounting for overlap. Cases created in iPHIS underwent deterministic and probabilistic linkage with the MOH’s Registered Persons Database (RPDB) containing encrypted health card numbers and demographic information for people ever registered with the Ontario Health Insurance Plan.
 
 **Results:** 
 
