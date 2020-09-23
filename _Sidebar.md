@@ -1,4 +1,4 @@
-(![ICES_logo tagline_Full Colour](https://user-images.githubusercontent.com/69646898/94068985-e4f30700-fdbd-11ea-8e5a-ffc90242ccd9.jpg))
+![ICES_logo tagline_Full Colour](https://user-images.githubusercontent.com/69646898/94068985-e4f30700-fdbd-11ea-8e5a-ffc90242ccd9.jpg)
 # Table of Contents
 ## [Introduction](https://github.com/icescentral/COVID19-Lab-Results/wiki#introduction)
 ## [Methods](https://github.com/icescentral/COVID19-Lab-Results/wiki#methods)
