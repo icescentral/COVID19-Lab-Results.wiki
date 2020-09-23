@@ -95,7 +95,7 @@ To quantify the degree of OLIS under-reporting, ICES determined the overlap betw
 
 **Methodology:** 
 * Other sources of COVID-19 laboratory test data were integrated to create a comprehensive (‘gold standard’) dataset, including: 
-  1. Distributed Testing Labs (DL): Testing data from labs within the COVID-19 Diagnostic Network (only up to April 13, 2020).
+* * Distributed Testing Labs (DL): Testing data from labs within the COVID-19 Diagnostic Network (only up to April 13, 2020).
   2. Public Health Ontario (PHO) Labware: All COVID-19 tests performed by a PHO laboratory (only up to May 21, 2020).
   3. Integrated Public Health Information System (iPHIS): Confirmed COVID-19 cases with additional risk factor and outcome information (cumulative dataset received daily) from all Ontario Public Health Units. This is the case data reported by the MOH. 
   4. OLIS.
