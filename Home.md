@@ -50,7 +50,7 @@ This script is modified and refined daily as new data comes in and as COVID-19 t
 
 The recommended analytical dataset (covid19_olis_epi.sas7bdat) is derived by aggregating information from the minimum dataset (created in Step 1) by unique individual + testing date (i.e., testing episode), to represent the overall COVID-19 testing result status for each tested individual on each day, using the [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script created by ICES. 
 
-Table 1. Variables included in the recommended analytical dataset.  
+**Table 1. Variables included in the recommended analytical dataset.**  
 | **Variable** | **Label** |
 | :------------ | :-------- |
 | prov | Province based on the postal code from OLIS record |
@@ -72,7 +72,7 @@ The [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/bl
 ### iv) Codes, scale or range of values
 The following is a list of COVID-19-specific TR or LOINC codes, and other TR/LOINC codes indicative of respiratory virus testing (Table 2). These codes, alongside keywords such as “COVID”, “SARS-CoV-2”, “Novel coronavirus” or “nCOV” or microorganism SNOMED codes (840533007 [SARS-CoV-2], 168209000 [No Virus Identified]), were used to define the data pull criteria from OLIS.
 
-Table 2. Test Request (TR) and Logical Observation Identifiers Names and Codes (LOINC) indicative of respiratory virus testing.  
+**Table 2. Test Request (TR) and Logical Observation Identifiers Names and Codes (LOINC) indicative of respiratory virus testing.**  
 | **TR or LOINC code**	| **Description** |
 | :------------ | :-------- |
 | TR12936-1	| 2019 Novel Coronavirus PCR |
@@ -105,10 +105,10 @@ Challenges included no common identifier for test/specimen across all 4 datasets
 
 **Results:** 
 
-Figure 1. Comparison of OLIS and iPHIS datasets up to August 26th, PHO Labware up to May 21st, and DL data up to April 13th, and shows the relative contributions of each dataset after accounting for overlap. At the time of this analysis, there were 10,616, 5,366, and 2,645 records unlinked from DL, PHO Labware and iPHIS, respectively. Cases created in iPHIS up to August 23rd underwent deterministic and probabilistic linkage.
+**Figure 1. Comparison of OLIS and iPHIS datasets up to August 26th, PHO Labware up to May 21st, and DL data up to April 13th, and shows the relative contributions of each dataset after accounting for overlap.** At the time of this analysis, there were 10,616, 5,366, and 2,645 records unlinked from DL, PHO Labware and iPHIS, respectively. Cases created in iPHIS up to August 23rd underwent deterministic and probabilistic linkage.
 ![Figure1](https://user-images.githubusercontent.com/69646898/94047858-abf86980-fda0-11ea-9f1b-922cdc826422.png)
 
-Figure 2. Cases in iPHIS as of August 26th (n=41,813) by diagnosing public health unit.
-
+**Figure 2. Cases in iPHIS as of August 26th (n=41,813) by diagnosing public health unit.**
+![Figure2](https://user-images.githubusercontent.com/69646898/94047994-d5b19080-fda0-11ea-8fc8-8d05682a35ad.png)
 
 
