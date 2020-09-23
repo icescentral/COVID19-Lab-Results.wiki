@@ -72,8 +72,8 @@ The [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/bl
 ### iv) Codes, scale or range of values
 The following is a list of COVID-19-specific TR or LOINC codes, and other TR/LOINC codes indicative of respiratory virus testing (Table 2). These codes, alongside keywords such as “COVID”, “SARS-CoV-2”, “Novel coronavirus” or “nCOV” or microorganism SNOMED codes (840533007 [SARS-CoV-2], 168209000 [No Virus Identified]), were used to define the data pull criteria from OLIS.
 
-**Table 2. Test request (TR) and LOINC codes indicative of respiratory virus testing**
-| **TR/LOINC code**	| **Description** |
+**Table 2. Test Request (TR) and Logical Observation Identifiers Names and Codes (LOINC) indicative of respiratory virus testing**
+| **TR or LOINC code**	| **Description** |
 | :------------ | :-------- |
 | TR12936-1	| 2019 Novel Coronavirus PCR |
 | TR12937-9	| 2019 Novel coronavirus RNA panel |
