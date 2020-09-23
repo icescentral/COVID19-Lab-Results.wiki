@@ -1,5 +1,5 @@
 # Introduction
-This Wiki describes the methods used at [ICES](https://www.ices.on.ca/) – an independent, non-profit research institute in Ontario, Canada – to identify Coronavirus Disease 2019 (COVID-19) infection in the Ontario Laboratory Information System (OLIS) – the provincial repository of laboratory tests and results – provided to ICES by eHealth Ontario (now part of Ontario Health Digital Services, OHDS). 
+This Wiki describes how the Ontario Laboratory Information System (OLIS) Coronavirus Disease 2019 (COVID-19) laboratory results data are received, processed, used and interpreted at [ICES](https://www.ices.on.ca/). OLIS – the provincial repository of laboratory tests and results – is provided to ICES by eHealth Ontario (now part of Ontario Health Digital Services, OHDS). ICES is an independent, non-profit research institute in Ontario, Canada.
 
 # Methods
 ## i)	Background Information
