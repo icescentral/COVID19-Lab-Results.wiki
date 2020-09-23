@@ -117,7 +117,7 @@ The number of individuals who tested positive in OLIS is around 90% of the cases
 
 **Considerations for Analysis**
 
-**_Start date_**
+**_Start date_** <br />
 
 The DWG recommends using the following criteria to analyze COVID-19 episodes with a valid result: 
 * ObservationDate ≥ January 15, 2020 
@@ -125,32 +125,33 @@ The DWG recommends using the following criteria to analyze COVID-19 episodes wit
 * valikn = ‘V’ 
 NOTE: In the ICES OLIS data, the first positive COVID-19 case was detected in mid-February 2020. It is suspected that earlier positive cases were not reported in OLIS; or if reported, came as a faxed document which ICES currently does not have access to. Tests dated prior to January 2020 are likely data entry errors in the ObservationDate field. ICES did not modify any dates from the original OLIS feed.
 
-**_Reported date_**
+**_Reported date_** <br />
 The reported date (ObservationReleaseDate) is when the COVID-19 result was completed and released. Nearly all results reported up to the day before receiving the dataset are in each daily dataset. There is variability in the time between specimen collection and reported date. The date used as an index date depends on the research question. For e.g., the specimen collection date (ObservationDate) = closest time to infection; the reported date = date when result was “finalized” and reported to public health units for case management follow-up.
 
-**_Unit of analysis_**
+**_Unit of analysis_** <br />
 Each row in the recommended analytic dataset is a testing episode. If counting the number of testing episodes per day then the interpretation = “Number of unique individuals tested per day”, not “Number of tests completed”. Individuals could have > 1 testing episode (multiple rows) over time (e.g. Day 1 = Negative, Day 10 = re-tested and positive). Depending on the research objective, you may need to select 1 testing episode per individual as your index.
 * E.g.: To compare individuals ever tested positive vs. negative, choose 1st positive testing episode
 * E.g.: To study health care use after COVID-19 testing, choose earliest testing episode
 
-**_Postal code_**
+**_Postal code_** <br />
 The pstlcode recorded in OLIS on a testing episode date might not be the same as the pstlcode in the most recent Ontario MOH Registered Persons Database (RPDB). The address information in OLIS is the patient’s address (“whatever was recorded by the lab”). Based on our current knowledge, it is unclear whether the address can represent other locations (e.g., setting of test, workplace). 
 
-**_Concurrent testing for other respiratory viruses_**
+**_Concurrent testing for other respiratory viruses_** <br />
 In some hospitals or in some types of patients (e.g., inpatients), other respiratory viruses along with COVID-19 are tested for simultaneously as part of the same lab order or test request. Where possible, the Python script assigned values for each respiratory virus. These variables are only available in the Level 1 minimum dataset. If it is important to know what other respiratory viruses were tested for on the same testing episode date, the ordersid(s) of the testing episode can be linked back to the Level 1 minimum dataset. However, it is possible that test requests for other respiratory virus that were part of the same ordersid or testing episode as a COVID-19 test were not part of the data cut from OHDS. Thus, if there are no results for other respiratory viruses this does not imply they were negative for other viruses.
 
-**_Location of specimen collection_**
+**_Location of specimen collection_** <br />
 The lab that performed the test and generated the result (PerformingLabOrgName) and the organization that reported the results into OLIS (ReportingLabOrgName) in the minimum dataset may not be an accurate proxy for where the specimen was collected. Other variables available include OrderingFacilityOrgName and SpecimenCollectionOrgName, however a high proportion of observations have these values missing. 
 
 ## Limitations/Cautions
 
-### Reporting delay 
+**_Reporting delay _**
 
 Due to the time required for transportation and processing of specimens, it takes up to 6 days for approximately 95% of results to be finalized and reported for a given testing date. In other words, the larger the difference between when the dataset was received and the specimen collection date (observationdate), the more likely we have all of the results for that specimen collection date.
 
-### Uncertain how to define unique “tests” in OLIS
+**_Uncertain how to define unique “tests” in OLIS_**
 
 The [Ontario MOH website](https://covid-19.ontario.ca/) reports “Total tests completed”, which represents the total tests completed by the COVID-19 Clinical Lab network and not persons tested (based on number reported by the laboratories in this network). How unique tests are recorded in OLIS depends on the performing and reporting laboratories. For example, a unique “test” may be defined by Testing event, Test request, Lab order, or by the target gene.
 
-###Under-reporting in OLIS
-Please refer to the v) Validation section for more information.
+**_Under-reporting in OLIS_**
+
+Please refer to the [v) Validation](https://github.com/icescentral/COVID19-Lab-Results/wiki#v-validation) section for more information.
