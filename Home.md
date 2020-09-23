@@ -102,7 +102,7 @@ Challenges included no common identifier for test/specimen across all 4 datasets
 ![Figure1](https://user-images.githubusercontent.com/69646898/94047858-abf86980-fda0-11ea-9f1b-922cdc826422.png)
 
 **Figure 2. Cases in iPHIS as of August 26th (n=41,813) by diagnosing public health unit.**
-![Figure2](https://user-images.githubusercontent.com/69646898/94047994-d5b19080-fda0-11ea-8fc8-8d05682a35ad.png)
+![Figure2](https://user-images.githubusercontent.com/69646898/94083030-40c68b80-fdd0-11ea-8c5f-2dd48463c8a4.png)
 
 The number of individuals who tested positive in OLIS is around 90% of the cases reported by the [Ontario MOH website](https://covid-19.ontario.ca/) (i.e. iPHIS). Under-reporting may be due to a number of factors, including that early tests were performed at the National Microbiology Laboratory (in addition PHO); some hospital labs did not contribute all or part of their data to OLIS (e.g., Hospital for Sick Children performed tests in March but was not a reporting lab in OLIS until April 20, therefore OLIS likely underestimates the number of children tested); changes in the responsibility for reporting of lab results into OLIS (e.g., miscommunication between ordering facility and performing laboratory as to who reports the final result to OLIS); unconsented records (~500 individuals); lab requisitions entered into OLIS without a health card number (HCN), or a medical record number (MRN) that would permit linkage. OHDS links HCNs to test results submitted to OLIS with an MRN if possible, however, as of July 31 2020, OLIS records for ~4,000 individuals are not in the ICES data feed due to unresolved HCNs.
 
