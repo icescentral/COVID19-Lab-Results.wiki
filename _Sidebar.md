@@ -1,4 +1,4 @@
-Introduction
+[Introduction](https://github.com/icescentral/COVID19-Lab-Results/wiki#introduction)
 
 Background Information
 
