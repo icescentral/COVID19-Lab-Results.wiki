@@ -118,7 +118,6 @@ The number of individuals who tested positive in OLIS is around 90% of the cases
 **Considerations for Analysis**
 
 **_Start date_** <br />
-
 The DWG recommends using the following criteria to analyze COVID-19 episodes with a valid result: 
 * ObservationDate ≥ January 15, 2020 
 * covidtest = ‘T’ 
@@ -144,14 +143,11 @@ The lab that performed the test and generated the result (PerformingLabOrgName) 
 
 ## Limitations/Cautions
 
-**_Reporting delay _**
-
+**_Reporting delay _** <br />
 Due to the time required for transportation and processing of specimens, it takes up to 6 days for approximately 95% of results to be finalized and reported for a given testing date. In other words, the larger the difference between when the dataset was received and the specimen collection date (observationdate), the more likely we have all of the results for that specimen collection date.
 
-**_Uncertain how to define unique “tests” in OLIS_**
-
+**_Uncertain how to define unique “tests” in OLIS_** <br />
 The [Ontario MOH website](https://covid-19.ontario.ca/) reports “Total tests completed”, which represents the total tests completed by the COVID-19 Clinical Lab network and not persons tested (based on number reported by the laboratories in this network). How unique tests are recorded in OLIS depends on the performing and reporting laboratories. For example, a unique “test” may be defined by Testing event, Test request, Lab order, or by the target gene.
 
-**_Under-reporting in OLIS_**
-
+**_Under-reporting in OLIS_** <br />
 Please refer to the [v) Validation](https://github.com/icescentral/COVID19-Lab-Results/wiki#v-validation) section for more information.
