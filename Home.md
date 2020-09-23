@@ -117,7 +117,7 @@ The number of individuals who tested positive in OLIS is around 90% of the cases
 
 **Considerations for Analysis**
 
-**_Start date_**
+**_Start date_**</br >
 The DWG recommends using the following criteria to analyze COVID-19 episodes with a valid result: 
 * ObservationDate ≥ January 15, 2020 
 * covidtest = ‘T’ 
