@@ -53,7 +53,14 @@ This script is modified and refined daily as new data comes in and as COVID-19 t
 The recommended analytical dataset (covid19_olis_epi.sas7bdat) is derived by aggregating information from the minimum dataset (created in Step 1) by unique individual + testing date (i.e., testing episode), to represent the overall COVID-19 testing result status for each tested individual on each day, using the [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script created by ICES. 
 
 **Table 1. Variables included in the recommended analytical dataset**
-| **Variable**            | **Label**                                                                                  |
-|-------------------------|--------------------------------------------------------------------------------------------|
+| **Variable**            | **Label**                                                                                    |
+| ----------------------- | :------------------------------------------------------------------------------------------- |
+| prov | Province based on the postal code from OLIS record |
+| pstlcode | Postal code from OLIS record |
+| bdate | Patient Date of Birth from OLIS record |
+| sex 	| Patient Sex from OLIS record |
+| ikn 	| ICES Key Number |
+
+
 
 
