@@ -148,7 +148,7 @@ The [Ontario MOH website](https://covid-19.ontario.ca/) reports “Total tests c
 Please refer to the [v) Validation](https://github.com/icescentral/COVID19-Lab-Results/wiki#v-validation) section for more information.
 
 # References <br />
-1. Ontario Health Digital Services. OLIS - Guidance to reporting COVID-19 results. Version 3.0, June 10, 2020.  
+1. Ontario Health Digital Services. [Guidance to reporting COVID-19 results Ontario Laboratories Information System (OLIS) Requirements Version 3.1]([https://ehealthontario.on.ca/files/public/support/OHDS_COVID19_Guidance_for_OLIS_Reports.pdf]). July 16, 2020. [Retrieved September 23, 2020]
 
 # Contact <br />
 Please email Branson Chen [branson.chen@ices.on.ca] for any questions about the COVID19_processing script, Kinwah Fung [kinwah.fung@ices.on.ca] and Hannah Chung [hannah.chung@ices.on.ca] for any questions about the COVID19_rollup script, and Mahmoud Azimaee [mahmoud.azimaee@ices.on.ca] for any other inquiries.
