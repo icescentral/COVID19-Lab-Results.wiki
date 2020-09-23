@@ -1,12 +1,10 @@
-# Ontario Laboratory Information System (OLIS) COVID-19 Laboratory Results at ICES
-
-This Wiki describes how the Ontario Laboratory Information System (OLIS) COVID-19 laboratory results data are received, processed, used and interpreted at ICES.
+This Wiki describes how the Ontario Laboratory Information System (OLIS) COVID-19 laboratory results data are received, processed, used and interpreted at ICES, an Ontario-based not-for-profit health institute.
 
 ## Date last updated 
 10-Sep-2020
 
 ## Introduction
-This Wiki describes the methods used at ICES to identify Coronavirus Disease 2019 (COVID-19) infection in the Ontario Laboratory Information System (OLIS) – the provincial repository of laboratory tests and results – provided to ICES by eHealth Ontario (now part of Ontario Health Digital Services, OHDS). This Wiki describes how COVID-19 tests are identified and processed for use at ICES. 
+This Wiki describes the methods used at ICES to identify Coronavirus Disease 2019 (COVID-19) infection in the Ontario Laboratory Information System (OLIS) – the provincial repository of laboratory tests and results – provided to ICES by eHealth Ontario (now part of Ontario Health Digital Services, OHDS). 
 
 ## Methods
 ### i)	Background Information
@@ -18,7 +16,7 @@ Since March 2020, the ICES OLIS COVID-19 Data Working Group (DWG), in collaborat
 On April 7th, 2020, ICES started to receive daily feeds of COVID-19 test orders recorded in OLIS, from OHDS. The data received are a minimum dataset extracted from lab orders with COVID-19-specific test request (TR) codes or Logical Observation Identifiers Names and Codes (LOINC) and other TR/LOINC codes indicative of viral or respiratory virus testing. See section **iv) Codes, scale or range of values** for the full list of the TR/LOINC codes used. 
 
 ### iii) Description of the steps
-The goal was to create an efficient method to accurately interpret large amounts of incoming COVID-19 data so that it can be used for research purposes as rapidly as possible. **Cleaning, parsing and aggregating of the OLIS COVID-19 data was conducted using Python scripts created at ICES, which are available along with a detailed description of the methodology on GitHub.** The scripts process the OHDS original minimum dataset into two research-ready datasets by: 1) parsing lab results pertaining to SARS-CoV-2 and other respiratory viruses, and 2) rolling-up the COVID-19 lab results into more clinically relevant “testing episodes”.
+The goal was to create an efficient method to accurately interpret large amounts of incoming COVID-19 data so that it can be used for research purposes as rapidly as possible. A set of [scripts](https://github.com/icescentral/COVID19-Lab-Results) were created at ICES to process the OHDS original minimum dataset into two research-ready datasets by: 1) parsing lab results pertaining to SARS-CoV-2 and other respiratory viruses, and 2) rolling-up the COVID-19 lab results into more clinically relevant “testing episodes”. We used Jupyter Notebook (including Python libraries: pandas, numpy, nltk, re) and designed the algorithms based on laboratory data from OLIS, but respiratory virus test results are likely to be reported in a similar fashion elsewhere. 
 
 
 **STEP 1: Creation of the minimum dataset**
