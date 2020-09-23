@@ -9,4 +9,4 @@
 * [Additional information](https://github.com/icescentral/COVID19-Lab-Results/wiki#vi-additional-information)
 ## [Limitations/Cautions](https://github.com/icescentral/COVID19-Lab-Results/wiki#limitationscautions)
 ## [References](https://github.com/icescentral/COVID19-Lab-Results/wiki#references-)
-## [Contact](https://github.com/icescentral/COVID19-Lab-Results/wiki#contact)
+## [Contact](https://github.com/icescentral/COVID19-Lab-Results/wiki#contact-)
