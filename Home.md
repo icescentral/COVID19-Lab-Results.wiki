@@ -114,7 +114,8 @@ The number of individuals who tested positive in OLIS is around 90% of the cases
 We recommend using the following criteria to analyze COVID-19 episodes with a valid result: 
 * ObservationDate ≥ January 15, 2020 
 * covidtest = ‘T’ 
-* valikn = ‘V’ <br /> 
+* valikn = ‘V’
+
 NOTE: In the ICES OLIS data, the first positive COVID-19 case was detected in mid-February 2020. It is suspected that earlier positive cases were not reported in OLIS; or if reported, came as a faxed document which ICES currently does not have access to. Tests dated prior to January 2020 are likely data entry errors in the ObservationDate field. ICES did not modify any dates from the original OLIS feed.
 
 **Reported date** <br />
