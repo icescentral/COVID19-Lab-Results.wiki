@@ -41,9 +41,9 @@ The following variables are appended to the original minimum dataset:
 
 For each virus, a value is assigned, as Positive [P], Presumptive-positive [S], Indeterminate [I], Negative [N], Pending [D], Cancelled [C], Rejected [R]. If the value is null, it is assumed that the individual was not tested for that specific virus on that date.
 
-The analysis here is applied at the TEST RESULT level, and each observation that is part of the test result will have the same virus interpretations. Before any downstream analysis, the output file of the Python script should be "rolled up" into more clinically relevant units of analysis (e.g., test result -> test request -> lab report -> testing episode). See Step 2 below.
+The analysis here is applied at the TEST RESULT level, and each observation that is part of the test result will have the same virus interpretations. Before any downstream analysis, the output file of this script should be "rolled up" into more clinically relevant units of analysis (e.g., test result -> test request -> lab report -> testing episode). See Step 2 below.
 
-This script is modified and refined daily as new data comes in and as COVID-19 testing expands to more laboratories. 
+This script is modified and refined daily as new data comes in and as COVID-19 testing expands to more laboratories. Please refer to the [Overview](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_processing.ipynb) section of the script for a more detailed description.
 
 
 **STEP 2: Creation of the recommended analytical dataset** 
@@ -67,7 +67,9 @@ The recommended analytical dataset (covid19_olis_epi.sas7bdat) is derived by agg
 | covidresult 	| COVID19 test result assigned at the testing episode-level based on the hierarchy of results among all ordersid on the same date. <br /> (Positive/Presumptive > Indeterminate > Negative > Pending > Cancelled > Rejected) | 
 | final_result_ordersids | All ORDERSIDs within the same testing episode that have the same final COVIDRESULT (assigned after roll-up) | 
 
-The [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script rolls-up interpretations from test results into "testing episodes", which we define as each unique combination of patientid and observationdate (i.e., specimen collection date). We created different hierarchies so that the most relevant COVID-related test results would take priority in the roll-up. Please refer to the [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) description for more details. 
+The [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script rolls-up interpretations from test results into "testing episodes", which we define as each unique combination of patientid and observationdate (i.e., specimen collection date). We created different hierarchies so that the most relevant COVID-related test results would take priority in the roll-up. Please refer to the [Overview](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) section of the script for a more detailed description. 
+
+
 
 
 
