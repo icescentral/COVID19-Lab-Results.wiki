@@ -13,7 +13,7 @@ On April 7th, 2020, ICES started to receive daily feeds of COVID-19 test orders 
 ## iii) Description of the steps
 The goal was to create an efficient method to accurately interpret large amounts of incoming COVID-19 data so that it can be used for research purposes as rapidly as possible. A set of [scripts](https://github.com/icescentral/COVID19-Lab-Results) were created at ICES to process the OHDS original minimum dataset into two research-ready datasets by: 1) parsing lab results pertaining to SARS-CoV-2 and other respiratory viruses, and 2) rolling-up the COVID-19 lab results into more clinically relevant “testing episodes”. We used Jupyter Notebook (including Python libraries: pandas, numpy, nltk, re) and designed the algorithms based on laboratory data from OLIS, but respiratory virus test results are likely to be reported in a similar fashion elsewhere. 
 
-# STEP 1: Creation of the minimum dataset
+### STEP 1: Creation of the minimum dataset
 
 The original minimum dataset received from OHDS contains identifiers to allow for linkage, in addition to test result information such as patient IDs, order IDs, lab names, TR codes, LOINC codes, test result release times, test result statuses, and test result in free-text. The free-text test result in this dataset is the main focus of cleaning activities using the [COVID19_processing.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_processing.ipynb) script developed by ICES. This script first cleans the text in the text field using some string manipulation and regular expressions, then employs tokenization to split the strings into smaller units (tokens). 
 
@@ -39,7 +39,7 @@ The analysis here is applied at the TEST RESULT level, and each observation that
 
 This script is modified and refined daily as new data comes in and as COVID-19 testing expands to more laboratories. Please refer to the [Overview](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_processing.ipynb) section of the script for a more detailed description.
 
-# STEP 2: Creation of the recommended analytical dataset
+### STEP 2: Creation of the recommended analytical dataset
 
 The recommended analytical dataset (covid19_olis_epi.sas7bdat) is derived by aggregating information from the minimum dataset (created in Step 1) by unique individual + testing date (i.e., testing episode), to represent the overall COVID-19 testing result status for each tested individual on each day, using the [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script created by ICES. 
 
