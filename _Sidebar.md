@@ -1,4 +1,3 @@
-[![ICES_logo tagline_Full Colour](https://user-images.githubusercontent.com/69646898/94068985-e4f30700-fdbd-11ea-8e5a-ffc90242ccd9.jpg)](https://www.ices.on.ca/)
 ## Table of Contents
 ### [Introduction](https://github.com/icescentral/COVID19-Lab-Results/wiki#introduction)
 ### [Methods](https://github.com/icescentral/COVID19-Lab-Results/wiki#methods)
@@ -11,3 +10,4 @@
 ### [Limitations/Cautions](https://github.com/icescentral/COVID19-Lab-Results/wiki#limitationscautions)
 ### [References](https://github.com/icescentral/COVID19-Lab-Results/wiki#references-)
 ### [Contact](https://github.com/icescentral/COVID19-Lab-Results/wiki#contact-)
+[![ICES_logo tagline_Full Colour](https://user-images.githubusercontent.com/69646898/94068985-e4f30700-fdbd-11ea-8e5a-ffc90242ccd9.jpg)](https://www.ices.on.ca/)
