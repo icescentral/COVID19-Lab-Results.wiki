@@ -153,3 +153,6 @@ Please email Branson Chen [branson.chen@ices.on.ca] for any questions about the 
 
 # Date last updated 
 23-Sep-2020
+
+# About ICES
+ICES is an independent, nonprofit research institute. As a prescribed entity under Ontario’s privacy legislation, ICES is authorized to collect and use health care data for the purposes of health system analysis, evaluation and decision support. Secure access to these data is governed by policies and procedures that are approved by the Information and Privacy Commissioner of Ontario. ICES research provides measures of health system performance, a clearer understanding of the shifting health care needs of Ontarians, and a stimulus for discussion of practical solutions to optimize scarce resources.
