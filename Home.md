@@ -15,9 +15,9 @@ The goal was to create an efficient method to accurately interpret large amounts
 
 ### STEP 1: Creation of the minimum dataset
 
-The original minimum dataset received from OHDS contains identifiers to allow for linkage, in addition to test result information such as patient IDs, order IDs, lab names, TR codes, LOINC codes, test result release times, test result statuses, and test result in free-text. The free-text test result in this dataset is the main focus of cleaning activities using the [COVID19_processing.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_processing.ipynb) script developed by ICES. This script first cleans the text in the text field using some string manipulation and regular expressions, then employs tokenization to split the strings into smaller units (tokens). 
+The **original minimum dataset** received from OHDS contains identifiers to allow for linkage, in addition to test result information such as patient IDs, order IDs, lab names, TR codes, LOINC codes, test result release times, test result statuses, and test result in free-text. The free-text test result in this dataset is the main focus of cleaning activities using the [COVID19_processing.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_processing.ipynb) script developed by ICES. This script first cleans the text in the text field using some string manipulation and regular expressions, then employs tokenization to split the strings into smaller units (tokens). 
 
-The output of this script assigns test results for COVID-19 and other respiratory viruses at the observation-level, which are appended to the original minimum dataset (covid19_olis_mds.sas7bdat). The original free-text test results and other identifying variables are removed before posting this dataset.
+The output of this script assigns test results for COVID-19 and other respiratory viruses at the observation-level, which are appended to the original minimum dataset. The original free-text test results and other identifying variables are removed before posting this dataset.
 
 The following variables are appended to the original minimum dataset:
 * covid – SARS-CoV-2
@@ -41,7 +41,7 @@ This script is modified and refined daily as new data comes in and as COVID-19 t
 
 ### STEP 2: Creation of the recommended analytical dataset
 
-The recommended analytical dataset (covid19_olis_epi.sas7bdat) is derived by aggregating information from the minimum dataset (created in Step 1) by unique individual + testing date (i.e., testing episode), to represent the overall COVID-19 testing result status for each tested individual on each day, using the [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script created by ICES. 
+The **recommended analytical dataset** is derived by aggregating information from the minimum dataset (created in Step 1) by unique individual + testing date (i.e., testing episode), to represent the overall COVID-19 testing result status for each tested individual on each day, using the [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script created by ICES. 
 
 **Table 1. Variables included in the recommended analytical dataset.**  
 | **Variable** | **Label** |
