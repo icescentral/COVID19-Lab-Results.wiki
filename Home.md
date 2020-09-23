@@ -91,10 +91,10 @@ To quantify the degree of OLIS under-reporting, ICES determined the overlap betw
 **Methodology:** 
 
 Other sources of COVID-19 laboratory test data were integrated to create a comprehensive (‘gold standard’) dataset, including: 
-1. Distributed Testing Labs (DL): Testing data from labs within the COVID-19 Diagnostic Network (only up to April 13, 2020)
-2. Public Health Ontario (PHO) Labware: All COVID-19 tests performed by a PHO laboratory (only up to May 21, 2020)
-3. Integrated Public Health Information System (iPHIS): Confirmed COVID-19 cases with additional risk factor and outcome information (cumulative dataset received daily) from all Ontario Public Health Units. This is the case data reported by the Ontario MOH. 
-4. OLIS
+> 1. Distributed Testing Labs (DL): Testing data from labs within the COVID-19 Diagnostic Network (only up to April 13, 2020)
+> 2. Public Health Ontario (PHO) Labware: All COVID-19 tests performed by a PHO laboratory (only up to May 21, 2020)
+> 3. Integrated Public Health Information System (iPHIS): Confirmed COVID-19 cases with additional risk factor and outcome information (cumulative dataset received daily) from all Ontario Public Health Units. This is the case data reported by the Ontario MOH. 
+> 4. OLIS
 
 Challenges included no common identifier for test/specimen across all 4 datasets; dates from each dataset are used differently (e.g., specimen collection date [OLIS] vs. login date [DL, Labware]); iPHIS is an individual-level dataset with only positive cases, while others are at the testing episode level (positive and negative). To avoid double counting testing episodes, we identified the “same” testing event across datasets by matching on dates (+/- 3 days). Results between datasets for “same” event were concordant >99%. To avoid double counting positive cases, we identified the “closest” test episode for each iPHIS case using specimen date > collection date > case reported date. The relative contributions of each dataset were compared after accounting for overlap. Cases created in iPHIS underwent deterministic and probabilistic linkage with the Ontario MOH’s Registered Persons Database (RPDB) containing encrypted health card numbers and demographic information for people ever registered with the Ontario Health Insurance Plan.
 
@@ -114,9 +114,9 @@ The number of individuals who tested positive in OLIS is around 90% of the cases
 
 **Start date** <br />
 The DWG recommends using the following criteria to analyze COVID-19 episodes with a valid result: 
-* ObservationDate ≥ January 15, 2020 
-* covidtest = ‘T’ 
-* valikn = ‘V’ 
+> * ObservationDate ≥ January 15, 2020 
+> * covidtest = ‘T’ 
+> * valikn = ‘V’ 
 NOTE: In the ICES OLIS data, the first positive COVID-19 case was detected in mid-February 2020. It is suspected that earlier positive cases were not reported in OLIS; or if reported, came as a faxed document which ICES currently does not have access to. Tests dated prior to January 2020 are likely data entry errors in the ObservationDate field. ICES did not modify any dates from the original OLIS feed.
 
 **Reported date** <br />
@@ -124,8 +124,8 @@ The reported date (ObservationReleaseDate) is when the COVID-19 result was compl
 
 **Unit of analysis** <br />
 Each row in the recommended analytic dataset is a testing episode. If counting the number of testing episodes per day then the interpretation = “Number of unique individuals tested per day”, not “Number of tests completed”. Individuals could have > 1 testing episode (multiple rows) over time (e.g. Day 1 = Negative, Day 10 = re-tested and positive). Depending on the research objective, you may need to select 1 testing episode per individual as your index.
-* E.g.: To compare individuals ever tested positive vs. negative, choose 1st positive testing episode
-* E.g.: To study health care use after COVID-19 testing, choose earliest testing episode
+> * E.g.: To compare individuals ever tested positive vs. negative, choose 1st positive testing episode
+> * E.g.: To study health care use after COVID-19 testing, choose earliest testing episode
 
 **Postal code** <br />
 The pstlcode recorded in OLIS on a testing episode date might not be the same as the pstlcode in the most recent Ontario MOH Registered Persons Database (RPDB). The address information in OLIS is the patient’s address (“whatever was recorded by the lab”). Based on our current knowledge, it is unclear whether the address can represent other locations (e.g., setting of test, workplace). 
