@@ -53,7 +53,7 @@ The **recommended analytical dataset** is derived by aggregating information fro
 | ikn 	| ICES Key Number |
 | valikn | Valid IKN? | 
 | observationdate | Specimen collection date | 
-| observationreleasedate | Result release date: the most recent observationreleasedate is selected among the ORDERSIDs with the same final COVIDRESULT. |
+| observationreleasedate | Result release date (the most recent observationreleasedate is selected among the ORDERSIDs with the same final COVIDRESULT) |
 | ordersid1-n 	| This ordersid variable can be linked back to the original dataset to get additional laboratory information (e.g., performing/reporting labs, specimen source [e.g., NASOPHARYGEAL, THROAT], TR/LOINC codes) if needed. If there is >1 ordersid on the same observation date, each will be listed from 1-_n_ | 
 | numordersid 	| Total # ORDERSIDs for this OBSERVATIONDATE (specimen collection date) | 
 | covidtest 	| Is it a COVID test (T/F)?  <br /> T if COVIDRESULT = Positive/Presumptive, Indeterminate, Negative, or Pending <br /> F if COVIDRESULT = Cancelled or Rejected/Invalid | 
