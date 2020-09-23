@@ -107,7 +107,7 @@ Challenges included no common identifier for test/specimen across all 4 datasets
 
 Figure 1. Comparison of OLIS and iPHIS datasets up to August 26th, PHO Labware up to May 21st, and DL data up to April 13th, and shows the relative contributions of each dataset after accounting for overlap. At the time of this analysis, there were 10,616, 5,366, and 2,645 records unlinked from DL, PHO Labware and iPHIS, respectively. Cases created in iPHIS up to August 23rd underwent deterministic and probabilistic linkage.
 
-
+![Figure1](https://user-images.githubusercontent.com/69646898/94047858-abf86980-fda0-11ea-9f1b-922cdc826422.png)
 
 
 
