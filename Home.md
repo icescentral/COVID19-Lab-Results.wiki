@@ -1,0 +1,54 @@
+# Ontario Laboratory Information System (OLIS) COVID-19 Laboratory Results at ICES
+
+This Wiki describes how the Ontario Laboratory Information System (OLIS) COVID-19 laboratory results data are received, processed, used and interpreted at ICES.
+
+## Date last updated 
+10-Sep-2020
+
+## Introduction
+This Wiki describes the methods used at ICES to identify Coronavirus Disease 2019 (COVID-19) infection in the Ontario Laboratory Information System (OLIS) – the provincial repository of laboratory tests and results – provided to ICES by eHealth Ontario (now part of Ontario Health Digital Services, OHDS). This Wiki describes how COVID-19 tests are identified and processed for use at ICES. 
+
+## Methods
+### i)	Background Information
+COVID-19 is a new highly infectious disease that is caused by the SARS-CoV-2 virus. It was first reported in China in December 2019, and the first known case in Ontario was on January 25, 2020. Coronaviruses are transmitted through respiratory droplets, causing respiratory infections. Symptoms can range from mild fever and cough, to more severe breathing difficulties, pneumonia, and death. COVID-19 infection is confirmed through laboratory tests by taking an upper or lower respiratory tract specimen (e.g. nasopharyngeal swab) and performing a real-time polymerase chain reaction (PCR) test. For more information on COVID-19, refer to the [Public Health Agency of Canada website – Coronavirus disease (COVID-19)](https://www.canada.ca/en/public-health/services/diseases/coronavirus-disease-covid-19.html). All Ontario labs reporting COVID-19 tests must adhere to reporting guidelines set out by the OHDS, including ensuring that all results are reported to OLIS<1>. 
+
+Since March 2020, the ICES OLIS COVID-19 Data Working Group (DWG), in collaboration with teams from the Health Analytics and Insights and Health Data Science branches from Ontario’s Ministry of Health (MOH), have worked swiftly to understand, interpret, and validate the OLIS COVID-19 data so they can be used for reporting and research purposes to address immediate public health and health systems questions. 
+
+### ii)	Data sources 
+On April 7th, 2020, ICES started to receive daily feeds of COVID-19 test orders recorded in OLIS, from OHDS. The data received are a minimum dataset extracted from lab orders with COVID-19-specific test request (TR) codes or Logical Observation Identifiers Names and Codes (LOINC) and other TR/LOINC codes indicative of viral or respiratory virus testing. See section **iv) Codes, scale or range of values** for the full list of the TR/LOINC codes used. 
+
+### iii) Description of the steps
+The goal was to create an efficient method to accurately interpret large amounts of incoming COVID-19 data so that it can be used for research purposes as rapidly as possible. **Cleaning, parsing and aggregating of the OLIS COVID-19 data was conducted using Python scripts created at ICES, which are available along with a detailed description of the methodology on GitHub.** The scripts process the OHDS original minimum dataset into two research-ready datasets by: 1) parsing lab results pertaining to SARS-CoV-2 and other respiratory viruses, and 2) rolling-up the COVID-19 lab results into more clinically relevant “testing episodes”.
+
+
+**STEP 1: Creation of the minimum dataset**
+
+The original minimum dataset received from OHDS contains identifiers to allow for linkage, in addition to test result information such as patient IDs, order IDs, lab names, TR codes, LOINC codes, test result release times, test result statuses, and test result in free-text. The free-text test result in this dataset is the main focus of cleaning activities using the [COVID19_processing.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_processing.ipynb) script developed by ICES. This script first cleans the text in the text field using some string manipulation and regular expressions, then employs tokenization to split the strings into smaller units (tokens). 
+
+The output of this script assigns test results for COVID-19 and other respiratory viruses at the observation-level, which are appended to the original minimum dataset (covid19_olis_mds.sas7bdat). The original free-text test results and other identifying variables are removed before posting this dataset.
+
+The following variables are appended to the original minimum dataset:
+* covid – SARS-CoV-2
+* adenovirus - Adenovirus
+* bocavirus – Bocavirus
+* coronavirus – Seasonal coronavirus, which is distinct from COVID-19
+* flu – Influenza
+* flu_a – Influenza A
+* flu_a_h1 – Influenza A/H1N1
+* flu_a_h3 - Influenza A/H3N2
+* flu_b – Influenza B
+* entero_rhino – Enterovirus / Rhinovirus
+* hmv – Human metapneumovirus
+* para – Parainfluenza
+
+For each virus, a value is assigned, as Positive [P], Presumptive-positive [S], Indeterminate [I], Negative [N], Pending [D], Cancelled [C], Rejected [R]. If the value is null, it is assumed that the individual was not tested for that specific virus on that date.
+
+The analysis here is applied at the TEST RESULT level, and each observation that is part of the test result will have the same virus interpretations. Before any downstream analysis, the output file of the Python script should be "rolled up" into more clinically relevant units of analysis (e.g., test result -> test request -> lab report -> testing episode). See Step 2 below.
+
+This script is modified and refined daily as new data comes in and as COVID-19 testing expands to more laboratories. 
+
+
+**STEP 2: Creation of the recommended analytical dataset** 
+
+The recommended analytical dataset (covid19_olis_epi.sas7bdat) is derived by aggregating information from the minimum dataset (created in Step 1) by unique individual + testing date (i.e., testing episode), to represent the overall COVID-19 testing result status for each tested individual on each day, using the [COVID19_rollup.ipynb](https://github.com/icescentral/COVID19-Lab-Results/blob/master/COVID19_rollup.ipynb) script created by ICES. 
+
