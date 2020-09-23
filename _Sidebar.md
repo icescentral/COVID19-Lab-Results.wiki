@@ -1,12 +1,19 @@
 [Introduction](https://github.com/icescentral/COVID19-Lab-Results/wiki#introduction)
 
-Background Information
+[Background information](https://github.com/icescentral/COVID19-Lab-Results/wiki#ibackground-information)
 
-Data sources
+[Data sources](https://github.com/icescentral/COVID19-Lab-Results/wiki#idata-sources)
+
 Description of the steps
+
 Codes, scale or range of values
+
 Validation
+
 Additional information
+
 Limitations/Cautions
+
 References
+
 Contacts
