@@ -81,7 +81,7 @@ The following is a list of COVID-19-specific TR or LOINC codes, and other TR/LOI
 | XON13529-3	| SARS coronavirus 2 ORF1ab:PrThr:Pt:XXX:Ord:Probe.amp.tar |
 | XON13531-9	| SARS coronavirus 2 S gene RNA:PrThr:Pt:XXX:Ord:Probe.amp.tar |
 
-These criteria were developed by OHDS, in consultation with ICES and the Ontario MOH, after review of early data feeds. Standardized reporting of COVID-19 results is encouraged but variability between laboratories is observed. The ICES DWG monitors and communicates changes as they are identified.
+These criteria were developed by OHDS, in consultation with ICES and the Ontario MOH, after review of early data feeds. Standardized reporting of COVID-19 results is encouraged but variability between laboratories is observed. The DWG monitors and communicates changes as they are identified.
 
 ## v) Validation
 To quantify the degree of OLIS under-reporting, ICES determined the overlap between OLIS and other sources of COVID-19 laboratory test data. 
@@ -111,7 +111,7 @@ The number of individuals who tested positive in OLIS is around 90% of the cases
 ### Considerations for Analysis
 
 **Start date** <br />
-The DWG recommends using the following criteria to analyze COVID-19 episodes with a valid result: 
+We recommend using the following criteria to analyze COVID-19 episodes with a valid result: 
 * ObservationDate ≥ January 15, 2020 
 * covidtest = ‘T’ 
 * valikn = ‘V’ 
